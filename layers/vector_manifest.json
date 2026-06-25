@@ -1,0 +1,17 @@
+{
+  "vectors": [
+    {
+      "id": "areas_silvestres",
+      "title": "Areas silvestres protegidas",
+      "url": "layers/vector/areas_silvestres_manuel_antonio.geojson",
+      "features": 2,
+      "opacity": 0.82,
+      "legend": [
+        [
+          "Parque Nacional Manuel Antonio",
+          "#14b8a6"
+        ]
+      ]
+    }
+  ]
+}

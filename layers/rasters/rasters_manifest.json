@@ -1,0 +1,122 @@
+{
+  "rasters": [
+    {
+      "id": "dem",
+      "title": "DEM / MDE",
+      "url": "layers/rasters/dem.png",
+      "bounds": [
+        [
+          9.254445079429365,
+          -84.25371335473464
+        ],
+        [
+          9.571787413568257,
+          -83.83975373298195
+        ]
+      ],
+      "opacity": 0.58,
+      "legend": [
+        [
+          "Bajo",
+          "#1f5750"
+        ],
+        [
+          "Medio",
+          "#b9a15c"
+        ],
+        [
+          "Alto",
+          "#f6f4e8"
+        ]
+      ]
+    },
+    {
+      "id": "uso_suelo",
+      "title": "Uso de suelo",
+      "url": "layers/rasters/uso_suelo.png",
+      "bounds": [
+        [
+          9.254387493164945,
+          -84.2537271351973
+        ],
+        [
+          9.571790302697194,
+          -83.83969075813063
+        ]
+      ],
+      "opacity": 0.72,
+      "legend": [
+        [
+          "Bosque / cobertura arborea",
+          "#1b7837"
+        ],
+        [
+          "Manglar",
+          "#006d2c"
+        ],
+        [
+          "Yolillal",
+          "#74c476"
+        ],
+        [
+          "Humedales",
+          "#41b6c4"
+        ],
+        [
+          "Cultivos",
+          "#fdae61"
+        ],
+        [
+          "Pastizales",
+          "#f46d43"
+        ],
+        [
+          "Urbano / construido",
+          "#d73027"
+        ],
+        [
+          "Otras tierras",
+          "#b8a06a"
+        ]
+      ]
+    },
+    {
+      "id": "riesgo",
+      "title": "Riesgo / susceptibilidad",
+      "url": "layers/rasters/riesgo.png",
+      "bounds": [
+        [
+          9.254445079429365,
+          -84.25371335473464
+        ],
+        [
+          9.571787413568257,
+          -83.83975373298195
+        ]
+      ],
+      "opacity": 0.74,
+      "legend": [
+        [
+          "Muy baja",
+          "#16a34a"
+        ],
+        [
+          "Baja",
+          "#84cc16"
+        ],
+        [
+          "Media",
+          "#eab308"
+        ],
+        [
+          "Alta",
+          "#f97316"
+        ],
+        [
+          "Muy alta",
+          "#dc2626"
+        ]
+      ]
+    }
+  ]
+}
